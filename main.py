@@ -2,7 +2,8 @@
 
 One square picture: a calm orange cat sits with clean paws together
 beside a freshly knocked-over red coffee mug, coffee spilled, while
-its giant wall shadow alone holds the mug. Exactly one proof.
+its giant wall shadow alone holds the mug. Exactly one proof,
+readable at a glance, no witness or apparatus stacking.
 Pure standard library, deterministic, no network.
 """
 
